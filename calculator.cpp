@@ -18,7 +18,13 @@ int main(){
     result = num1 * num2;
     break;
     case '/':
+    if(num2 != 0){
     result= num1 / num2;
+    cout<< "result:" << result<< endl;
+    }
+    else{
+        cout<< "Error cannot divide by zero!"<< endl;
+    }
     break;
     default:
     cout<< "invalid operator!"<<endl;
